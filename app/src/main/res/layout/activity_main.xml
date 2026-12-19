@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bar"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:minWidth="72dp"
+            android:background="@drawable/button_bg"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:nextFocusRight="@id/btnForward"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:text="@string/back"
+            android:textAllCaps="false"
+            android:textColor="@color/text" />
+
+        <Button
+            android:id="@+id/btnForward"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:minWidth="72dp"
+            android:background="@drawable/button_bg"
+            android:focusable="true"
+            android:nextFocusLeft="@id/btnBack"
+            android:nextFocusRight="@id/btnReload"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:text="@string/forward"
+            android:textAllCaps="false"
+            android:textColor="@color/text" />
+
+        <Button
+            android:id="@+id/btnReload"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:minWidth="72dp"
+            android:background="@drawable/button_bg"
+            android:focusable="true"
+            android:nextFocusLeft="@id/btnForward"
+            android:nextFocusRight="@id/btnHome"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:text="@string/reload"
+            android:textAllCaps="false"
+            android:textColor="@color/text" />
+
+        <Button
+            android:id="@+id/btnHome"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:minWidth="72dp"
+            android:background="@drawable/button_bg"
+            android:focusable="true"
+            android:nextFocusLeft="@id/btnReload"
+            android:nextFocusRight="@id/urlInput"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:text="@string/home"
+            android:textAllCaps="false"
+            android:textColor="@color/text" />
+
+        <EditText
+            android:id="@+id/urlInput"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:background="@drawable/url_bg"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:hint="@string/hint_url"
+            android:imeOptions="actionGo"
+            android:inputType="textUri"
+            android:nextFocusLeft="@id/btnHome"
+            android:nextFocusRight="@id/btnGo"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:singleLine="true"
+            android:textColor="@color/text"
+            android:textColorHint="@color/hint" />
+
+        <Button
+            android:id="@+id/btnGo"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:minWidth="64dp"
+            android:background="@drawable/button_bg"
+            android:focusable="true"
+            android:nextFocusLeft="@id/urlInput"
+            android:nextFocusRight="@id/btnMode"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:text="@string/go"
+            android:textAllCaps="false"
+            android:textColor="@color/text" />
+
+        <Button
+            android:id="@+id/btnMode"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:minWidth="120dp"
+            android:background="@drawable/button_bg"
+            android:focusable="true"
+            android:nextFocusLeft="@id/btnGo"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:text="@string/desktop_mode"
+            android:textAllCaps="false"
+            android:textColor="@color/text" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:indeterminate="false"
+        android:max="100"
+        android:progressTint="@color/accent"
+        android:visibility="gone" />
+
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:focusable="true"
+        android:focusableInTouchMode="true" />
+
+</LinearLayout>
