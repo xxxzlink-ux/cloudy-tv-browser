@@ -1,0 +1,9 @@
+<resources>
+    <color name="bg">#0F1720</color>
+    <color name="bar">#182331</color>
+    <color name="accent">#7DD3FC</color>
+    <color name="text">#F3F7FB</color>
+    <color name="hint">#9FB3C8</color>
+    <color name="button">#243447</color>
+    <color name="button_focus">#36516D</color>
+</resources>

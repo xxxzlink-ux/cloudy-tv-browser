@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">cl0udly TV Browser</string>
+    <string name="hint_url">Digite URL ou busca</string>
+    <string name="go">Ir</string>
+    <string name="back">Voltar</string>
+    <string name="forward">Avançar</string>
+    <string name="reload">Recarregar</string>
+    <string name="home">Início</string>
+    <string name="desktop_mode">Modo desktop</string>
+    <string name="mobile_mode">Modo mobile</string>
+</resources>
